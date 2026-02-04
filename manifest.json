@@ -1,0 +1,34 @@
+{
+    "name": "GLM-OCR",
+    "url": "https://github.com/your-repo/glm-ocr",
+    "models": [
+        {
+            "base_name": "zai-org/GLM-OCR",
+            "base_filename": "GLM-OCR",
+            "author": "zai-org",
+            "license": "Apache-2.0",
+            "source": "https://huggingface.co/zai-org/GLM-OCR",
+            "description": "GLM-OCR is a vision-language model for document understanding. Supports text recognition, formula recognition, table recognition, and custom structured extraction via JSON prompts.",
+            "tags": [
+                "ocr",
+                "document-understanding",
+                "visual-document-retrieval"
+            ],
+            "date_added": "2025-02-03",
+            "requirements": {
+                "packages": [
+                    "torch",
+                    "transformers>=5.0.0",
+                    "pillow",
+                    "accelerate"
+                ],
+                "cpu": {
+                    "support": true
+                },
+                "gpu": {
+                    "support": true
+                }
+            }
+        }
+    ]
+}
