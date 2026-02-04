@@ -18,9 +18,7 @@
             "requirements": {
                 "packages": [
                     "torch",
-                    "transformers>=5.0.0",
-                    "pillow",
-                    "accelerate"
+                    "transformers"
                 ],
                 "cpu": {
                     "support": true
