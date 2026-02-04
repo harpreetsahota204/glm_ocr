@@ -1,6 +1,6 @@
 {
     "name": "GLM-OCR",
-    "url": "https://github.com/your-repo/glm-ocr",
+    "url": "https://github.com/harpreetsahota204/glm_ocr",
     "models": [
         {
             "base_name": "zai-org/GLM-OCR",
@@ -14,7 +14,7 @@
                 "document-understanding",
                 "visual-document-retrieval"
             ],
-            "date_added": "2025-02-03",
+            "date_added": "2026-02-03",
             "requirements": {
                 "packages": [
                     "torch",
