@@ -348,15 +348,31 @@ class GLMOCR(Model, SupportsGetItem, TorchModelMixin):
         """
         prompt = self._get_prompt()
         
-        return [
-            {
-                "role": "user",
-                "content": [
-                    {"type": "image", "image": image},
-                    {"type": "text", "text": prompt}
-                ],
-            }
-        ]
+        if self._operation == "custom":
+            # Custom prompt as system message for structured extraction
+            return [
+                {
+                    "role": "system",
+                    "content": prompt
+                },
+                {
+                    "role": "user",
+                    "content": [
+                        {"type": "image", "image": image}
+                    ],
+                }
+            ]
+        else:
+            # Standard operations with prompt in user message
+            return [
+                {
+                    "role": "user",
+                    "content": [
+                        {"type": "image", "image": image},
+                        {"type": "text", "text": prompt}
+                    ],
+                }
+            ]
     
     def _process_single(self, image: Image.Image) -> str:
         """Process a single image through the model.
